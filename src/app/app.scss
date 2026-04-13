@@ -1,0 +1,110 @@
+.main-toolbar {
+  display: flex;
+  justify-content: center; /* Centra el título horizontalmente */
+  height: 80px; /* Hace la barra un poco más alta */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Agrega una sombra elegante */
+  z-index: 1000;
+  position: sticky;
+  top: 0;
+
+  .page-title {
+    font-size: 2rem; /* Aumenta significativamente el tamaño */
+    font-weight: 700; /* Lo hace más negrita */
+    letter-spacing: 1.5px; /* Separa un poco las letras para estilo moderno */
+    text-transform: uppercase; /* Opcional: Todo en mayúsculas para impacto */
+    font-family: 'Roboto', sans-serif;
+    
+  }
+}
+
+body {
+  font-family: Roboto, Arial, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(25, 118, 210, 0.10), transparent 28%),
+    radial-gradient(circle at top right, rgba(13, 71, 161, 0.08), transparent 24%),
+    linear-gradient(180deg, #f6f9fc 0%, #eef3f8 100%);
+  color: #930ee5;
+}
+
+.main-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+// Estilos del Resumen Automático
+.summary-card {
+  margin-bottom: 20px;
+  background-color: #f5f5f5;
+  
+  .summary-content {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    
+    .stat {
+      text-align: center;
+      .label { display: block; font-size: 0.9rem; color: #666; }
+      .value { font-size: 1.5rem; font-weight: bold; color: #3f51b5; }
+    }
+  }
+}
+
+// Estilos del Formulario
+.form-card {
+  margin-bottom: 30px;
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 10px;
+  }
+}
+
+// Filtros
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+// Tarjetas de la Lista
+.activity-card {
+  margin-bottom: 15px;
+  transition: transform 0.2s;
+  border-left: 5px solid #ccc; // Borde por defecto
+
+  &:hover { transform: scale(1.01); }
+
+  // Colores por prioridad (Requisito 4.7)
+  &.border-alta { border-left-color: #f44336; }   // Rojo
+  &.border-media { border-left-color: #ff9800; }  // Naranja
+  &.border-baja { border-left-color: #4caf50; }   // Verde
+
+  .card-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+  }
+
+  .details {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex-grow: 1;
+    margin: 0 20px;
+  }
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #999;
+  margin-top: 50px;
+}
